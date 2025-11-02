@@ -1,4 +1,5 @@
 # End-to-end-Medical-Chatbot-using-Llama2
+This is a medical chatbot one can use if he/she is too lazy to take a doctor's appointment and search his/her sickness through this chatbot interface.
 
 # How to run?
 ### STEPS:
